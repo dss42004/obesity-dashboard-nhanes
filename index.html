@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NHANES Obesity Dashboard</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-top">
+      <h1>NHANES Obesity Dashboard</h1>
+      <button id="resetFilters">Reset Filters</button>
+    </div>
+
+    <p class="subtitle">
+      Question: <strong>What demographic factors are most associated with obesity in the US?</strong><br />
+      Data source: NHANES (BMI, Age, Sex, Race/Ethnicity, Income-to-Poverty Ratio).
+    </p>
+
+    <p class="video-link">
+      Project Video Walkthrough:
+      <a href="https://youtu.be/UI78N8uO8GM"
+         target="_blank"
+         rel="noopener noreferrer">
+        https://youtu.be/1DTHcwcinKU
+      </a>
+    </p>
+  </header>
+
+  <main>
+    <div class="dashboard-grid">
+      <section class="chart-section">
+        <h2>Obesity Rate by Sex</h2>
+        <div id="chart-sex" class="chart-container"></div>
+      </section>
+
+      <section class="chart-section">
+        <h2>Obesity Rate by Race/Ethnicity</h2>
+        <div id="chart-race" class="chart-container"></div>
+      </section>
+
+      <section class="chart-section">
+        <h2>Obesity Rate by Age Group</h2>
+        <div id="chart-age" class="chart-container"></div>
+      </section>
+    </div>
+
+    <section class="chart-section bottom-wide">
+      <h2>BMI vs Income-to-Poverty Ratio</h2>
+      <p class="chart-caption">
+        Each point represents an individual. Color encodes race/ethnicity.
+      </p>
+      <div id="chart-income" class="chart-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Milestone 3 – CPSC 4030</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
