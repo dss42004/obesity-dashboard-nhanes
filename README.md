@@ -30,14 +30,8 @@ The visualization suggests that obesity rates vary across demographic groups, wi
 - Data cleaning and transformation  
 - CDC NHANES dataset  
 
-## How to Run Locally
-1. Clone the repository  
-2. Navigate to the project folder  
-3. Run a local server:
-```bash
-python3 -m http.server 8000
-```
-5. Open in your browser: http://localhost:8000
+## Dashboard Link
+Link: https://dss42004.github.io/obesity-dashboard-nhanes/
 
 ## Data Source
 CDC NHANES dataset (via Kaggle)
